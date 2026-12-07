@@ -5,18 +5,19 @@
 [![Latest Release](https://img.shields.io/github/v/release/Rofii/Fleet?label=Download&color=1f6feb)](https://github.com/Rofii/Fleet/releases/latest)
 ![Players](https://img.shields.io/badge/Players-1--4%20Local%20Co--Op-ff4d57)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20x64-00b8d9)
+![Engine](https://img.shields.io/badge/Engine-Godot%204.7-478cbf)
 
 Fleet is a fast-paced twin-stick space survival roguelike built for solo pilots or 2–4 player couch co-op on a single shared screen. Draft tiered ship upgrades between waves, revive fallen wingmen inside proximity rings, conquer a 5-boss escalation tour as the arena dynamically expands, and level up persistent pilot profiles.
-
-> This repository hosts public release downloads for **Fleet** (no source code).
 
 ---
 
 ## Download & Play (Windows)
 
-1. Go to the **[Latest Release](https://github.com/Rofii/Fleet/releases/latest)** and download **`Fleet-v0.4.0-windows-x64.zip`**.
+Standalone Windows builds are hosted in the public **[Fleet-Releases](https://github.com/Rofii/Fleet/releases/latest)** repository:
+
+1. Download **`Fleet-v0.4.1-windows-x64.zip`** from the [Latest Release](https://github.com/Rofii/Fleet/releases/latest).
 2. Extract the archive to any folder.
-3. Run **`Fleet v0.4.0.exe`**.
+3. Run **`Fleet v0.4.1.exe`**.
 
 ---
 
@@ -213,3 +214,20 @@ Keyboard & Mouse uses responsive WASD movement with precise mouse-cursor aiming,
 | **Pilot Perks Modal** | Select Perk / Add (+1) / Refund (-1) | `W` / `S` / Arrows • `A` / `D`, `-` / `+`, `Enter` / `Space` (+1), or Click |
 | **Pilot Perks Modal** | Reset All Points / Close | `R` *(Reset)* • `Esc` / `Backspace` / Click **Close** |
 | **On-Screen Keyboard** | Type / Backspace / Space / Confirm / Cancel | Physical keyboard typing (or Click) • `Backspace` • `Spacebar` • `Enter` *(Done)* • `Esc` *(Cancel)* |
+
+---
+
+## Development & Building from Source
+
+- **Engine:** Godot `4.7.x` (Standard) using the **GL Compatibility** (`gl_compatibility`) renderer.
+- **Version & Changelog Sync:**
+  ```bash
+  python tools/version.py show
+  python tools/version.py check
+  ```
+- **Windows Release Export:**
+  ```bash
+  python tools/export.py
+  ```
+  Produces `dist/windows/Fleet v<version>.exe` and `dist/Fleet-v<version>-windows-x64.zip`.
+- **Headless Automated Tests:** Run suites under `tests/` (`test_hud_redesign.gd`, `test_settings_overlay.gd`, `test_audit_regressions.gd`, `test_pause_player_stats.gd`) via Godot console with `--headless --path . --script res://tests/<suite>.gd`.
