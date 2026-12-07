@@ -29,7 +29,7 @@ Fleet is a fast-paced twin-stick space survival roguelike built for solo pilots 
   - **Light Speed Mode:** Jump straight into Wave 5 at Team Level 5 with **4 back-to-back pre-wave upgrade drafts** before the first boss arrives.
   - **Difficulties:** **Easy** (`0.85×` score, gentler scaling), **Normal** (`1.00×` score), and **Hard** (`1.25×` score, aggressive swarms, earlier elites).
 - **5-Boss Tour & Dynamic Arena Expansion:** Face a co-op-scaled boss every 5 waves—**Dreadnought** (W5) → **Carrier** (W10) → **Artillery** (W15) → **Singularity** (W20) → **Interceptor** (W25)—followed by a no-repeat endless shuffle on Wave 30+. Starting on the 2nd boss clear, the battlefield expands symmetrically by `+15%` per boss clear (up to `1.60×`).
-- **Tactical Sci-Fi HUD & Adaptive Audio:** Procedural chamfered player HUD cards with 10-segment slanted health/revive bars, live tactical status readouts, and player-colored low-health glows that intensify as hull integrity drops—paired with an adaptive 10-track soundtrack (plus a Legacy 2-track toggle in Settings).
+- **Flight Deck Terminal UI & Adaptive Audio:** Cohesive chamfered dark-glass UI across every menu, lobby bay, upgrade draft, and overlay (`Chakra Petch` + `JetBrains Mono` typography, hardware keycap chips, and procedural player-colored low-health HUD glows)—paired with an adaptive 10-track soundtrack (plus a Legacy 2-track toggle in Settings).
 - **Multi-Monitor Arena Spanning:** Stretch the battlefield seamlessly across adjacent monitors from **Settings → Graphics** while keeping menus, popups, and HUD banners anchored cleanly (with a **HUD Layout** toggle between `Primary Display` and `Full Span`).
 
 ---
