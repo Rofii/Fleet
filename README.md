@@ -2,7 +2,7 @@
 
 **1–4 Player Local Co-Op Space Arena Roguelike**
 
-[![Latest Release](https://img.shields.io/github/v/release/Rofii/Fleet-Releases?label=Download&color=1f6feb)](https://github.com/Rofii/Fleet-Releases/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/Rofii/Fleet?label=Download&color=1f6feb)](https://github.com/Rofii/Fleet/releases/latest)
 ![Players](https://img.shields.io/badge/Players-1--4%20Local%20Co--Op-ff4d57)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20x64-00b8d9)
 
@@ -14,7 +14,7 @@ Fleet is a fast-paced twin-stick space survival roguelike built for solo pilots 
 
 ## Download & Play (Windows)
 
-1. Go to the **[Latest Release](https://github.com/Rofii/Fleet-Releases/releases/latest)** and download **`Fleet-v0.4.0-windows-x64.zip`**.
+1. Go to the **[Latest Release](https://github.com/Rofii/Fleet/releases/latest)** and download **`Fleet-v0.4.0-windows-x64.zip`**.
 2. Extract the archive to any folder.
 3. Run **`Fleet v0.4.0.exe`**.
 
